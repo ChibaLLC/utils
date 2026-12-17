@@ -1,8 +1,6 @@
+import { defineNitroPlugin, useRuntimeConfig } from 'nitropack/runtime'
 import { getSecrets, splitPublicPrivateVars } from '../../client'
 import { applyRuntimeConfigEnv, getTestVars, hasCompleteCredentials, reconcileConfig, setEnv } from '../../env'
-
-declare function defineNitroPlugin(plugin: (nitroApp: any) => void): unknown
-declare function useRuntimeConfig(event?: any): Record<string, any>
 
 const BOOTSTRAP_KEYS = [
   'SHELVE_URL',
