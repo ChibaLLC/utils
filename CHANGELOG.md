@@ -1,5 +1,11 @@
 # @chiballc/utils
 
+## 2.7.1
+
+### Patch Changes
+
+- Fix relative import paths in `kishelve` runtime server plugin (`../../client`, `../../env`) and add native Cloudflare Workers `cloudflare:scheduled` + `event.context.cloudflare.env` bootstrap hydration.
+
 ## 2.7.0
 
 ### Minor Changes
