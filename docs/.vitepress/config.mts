@@ -27,6 +27,7 @@ export default defineConfig({
           { text: "Worker Messaging", link: "/packages/workers" },
           { text: "Images", link: "/packages/images" },
           { text: "Kibao", link: "/packages/kibao" },
+          { text: "Kishelve", link: "/packages/kishelve" },
         ],
       },
       {
@@ -35,6 +36,7 @@ export default defineConfig({
           { text: "Core Exports", link: "/reference/core" },
           { text: "Worker Exports", link: "/reference/workers" },
           { text: "Kibao Exports", link: "/reference/kibao" },
+          { text: "Kishelve Exports", link: "/reference/kishelve" },
         ],
       },
     ],

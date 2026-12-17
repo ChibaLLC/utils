@@ -1,0 +1,46 @@
+{
+  "name": "kishelve",
+  "version": "1.0.0",
+  "description": "Nuxt Shelve Module (zero-CLI REST secrets loader for Node and Cloudflare Workers)",
+  "repository": "https://github.com/ChibaLLC/utils",
+  "license": "MIT",
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./dist/types.d.mts",
+      "import": "./dist/module.mjs"
+    },
+    "./runtime": "./dist/runtime"
+  },
+  "main": "./dist/module.mjs",
+  "typesVersions": {
+    "*": {
+      ".": [
+        "./dist/types.d.mts"
+      ]
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "prepack": "nuxt-module-build build",
+    "test": "vitest run",
+    "test:types": "nuxt-module-build prepare && tsc --noEmit"
+  },
+  "dependencies": {
+    "@nuxt/kit": "^4.4.6",
+    "consola": "^3.4.2",
+    "defu": "^6.1.7",
+    "std-env": "^4.0.0-rc.1",
+    "ufo": "^1.6.4"
+  },
+  "devDependencies": {
+    "@nuxt/module-builder": "^1.0.2",
+    "@nuxt/schema": "^4.4.6",
+    "@types/node": "latest",
+    "nuxt": "^4.5.0",
+    "typescript": "~6.0.3",
+    "vitest": "^4.1.7"
+  }
+}
