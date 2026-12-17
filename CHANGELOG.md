@@ -1,5 +1,11 @@
 # @chiballc/utils
 
+## 2.7.0
+
+### Minor Changes
+
+- 3200fd4: Add `kishelve` (`@chiballc/utils/kishelve` and `@chiballc/utils/kishelve/runtime`), a zero-CLI Nuxt module and bounded REST client for reading public and private project variables directly from a Shelve server over standard `fetch` (Cloudflare Workers, Node, and Bun), complete with `AbortSignal` support, a 256 KiB response ceiling, value-free errors, `NUXT_PUBLIC_` splitting, test fixtures, and VitePress documentation.
+
 ## 2.6.4
 
 ### Patch Changes
