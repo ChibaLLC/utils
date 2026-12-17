@@ -53,6 +53,19 @@
       "types": "./dist/kibao/dist/runtime/*.d.ts",
       "import": "./dist/kibao/dist/runtime/*.js"
     },
+    "./kishelve": {
+      "types": "./dist/kishelve/dist/types.d.mts",
+      "import": "./dist/kishelve/dist/module.mjs"
+    },
+    "./kishelve/package.json": "./dist/kishelve/dist/package.json",
+    "./kishelve/runtime": {
+      "types": "./dist/kishelve/dist/runtime/index.d.ts",
+      "import": "./dist/kishelve/dist/runtime/index.js"
+    },
+    "./kishelve/runtime/*": {
+      "types": "./dist/kishelve/dist/runtime/*.d.ts",
+      "import": "./dist/kishelve/dist/runtime/*.js"
+    },
     "./images": {
       "workerd": {
         "types": "./dist/images/cloudflare.d.mts",
@@ -98,11 +111,13 @@
     "./package.json": "./package.json"
   },
   "scripts": {
-    "test": "pnpm run test:ho3 && pnpm run test:images && pnpm run test:kibao",
+    "test": "pnpm run test:ho3 && pnpm run test:images && pnpm run test:kibao && pnpm run test:kishelve",
     "test:ho3": "vitest run packages/ho3",
     "test:kibao": "node ./scripts/validate-kibao.mjs && pnpm --filter kibao-playground build",
-    "build": "pnpm rolldown -c && pnpm run build:kibao",
+    "test:kishelve": "vitest run packages/nuxt-shelve && node ./scripts/validate-kishelve.mjs",
+    "build": "pnpm rolldown -c && pnpm run build:kibao && pnpm run build:kishelve",
     "build:kibao": "pnpm --filter kibao exec nuxt-module-build prepare && pnpm --filter kibao run prepack && node ./scripts/copy-kibao.mjs",
+    "build:kishelve": "pnpm --filter kishelve exec nuxt-module-build prepare && pnpm --filter kishelve run prepack && node ./scripts/copy-kishelve.mjs",
     "docs:dev": "vitepress dev docs",
     "docs:build": "vitepress build docs",
     "docs:preview": "vitepress preview docs",
